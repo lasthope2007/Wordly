@@ -1,0 +1,128 @@
+[
+  {
+    "id": "daily-life",
+    "en": "Daily Life",
+    "fa": "زندگی روزمره",
+    "icon": "home",
+    "tone": "teal",
+    "size": "large",
+    "description": "واژه‌هایی برای خانه، خرید، رفت‌وآمد و کارهای روزانه."
+  },
+  {
+    "id": "technology",
+    "en": "Technology",
+    "fa": "فناوری",
+    "icon": "cpu",
+    "tone": "sky",
+    "size": "large",
+    "description": "کلمه‌های گوشی، رایانه، اینترنت و ابزارهای دیجیتال."
+  },
+  {
+    "id": "programming",
+    "en": "Programming",
+    "fa": "برنامه‌نویسی",
+    "icon": "code",
+    "tone": "violet",
+    "size": "normal",
+    "description": "اصطلاح‌های پایه برای کدنویسی، داده و نرم‌افزار."
+  },
+  {
+    "id": "business",
+    "en": "Business",
+    "fa": "کسب‌وکار",
+    "icon": "chart",
+    "tone": "amber",
+    "size": "normal",
+    "description": "واژگان خرید، فروش، شرکت، پول و بازار."
+  },
+  {
+    "id": "education",
+    "en": "Education",
+    "fa": "آموزش",
+    "icon": "book",
+    "tone": "teal",
+    "size": "normal",
+    "description": "کلمه‌های کلاس، درس، آزمون و یادگیری."
+  },
+  {
+    "id": "travel",
+    "en": "Travel",
+    "fa": "سفر",
+    "icon": "plane",
+    "tone": "sky",
+    "size": "normal",
+    "description": "واژه‌هایی برای سفر، شهرها، حمل‌ونقل و اقامت."
+  },
+  {
+    "id": "food",
+    "en": "Food",
+    "fa": "خوراک",
+    "icon": "utensils",
+    "tone": "rose",
+    "size": "normal",
+    "description": "نام غذاها، آشپزی، رستوران و خرید خوراک."
+  },
+  {
+    "id": "communication",
+    "en": "Communication",
+    "fa": "ارتباط",
+    "icon": "chat",
+    "tone": "violet",
+    "size": "normal",
+    "description": "کلمه‌هایی برای گفت‌وگو، پیام، نظر و ارتباط با دیگران."
+  },
+  {
+    "id": "science",
+    "en": "Science",
+    "fa": "علم",
+    "icon": "flask",
+    "tone": "sky",
+    "size": "normal",
+    "description": "واژگان عمومی پژوهش، آزمایش، بدن و جهان."
+  },
+  {
+    "id": "nature",
+    "en": "Nature",
+    "fa": "طبیعت",
+    "icon": "leaf",
+    "tone": "green",
+    "size": "normal",
+    "description": "کلمه‌های فصل‌ها، گیاهان، حیوانات، هوا و محیط‌زیست."
+  },
+  {
+    "id": "emotions",
+    "en": "Emotions",
+    "fa": "احساسات",
+    "icon": "heart",
+    "tone": "rose",
+    "size": "normal",
+    "description": "واژه‌هایی برای بیان احساس‌ها، نگرش و حال درونی."
+  },
+  {
+    "id": "work",
+    "en": "Work",
+    "fa": "کار",
+    "icon": "briefcase",
+    "tone": "amber",
+    "size": "normal",
+    "description": "کلمه‌های شغل، همکاران، مدیریت و محیط کار."
+  },
+  {
+    "id": "family",
+    "en": "Family",
+    "fa": "خانواده",
+    "icon": "users",
+    "tone": "green",
+    "size": "normal",
+    "description": "واژگان اعضای خانواده، روابط و خانه."
+  },
+  {
+    "id": "university",
+    "en": "University",
+    "fa": "دانشگاه",
+    "icon": "cap",
+    "tone": "violet",
+    "size": "normal",
+    "description": "کلمه‌هایی برای تحصیل، پژوهش، رشته‌ها و زندگی دانشجویی."
+  }
+]

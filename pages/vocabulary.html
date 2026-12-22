@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-base="..">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>کاوش واژگان | واژگان انگلیسی</title>
+  <meta name="description" content="جست‌وجو و مرور بیش از هزار واژهٔ انگلیسی با ترجمهٔ فارسی، سطح CEFR، موضوع، مثال و تلفظ.">
+  <meta name="theme-color" content="#f6f2ea">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <script type="module" src="../assets/js/vocabulary.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="صفحهٔ اصلی">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </span>
+        <span class="brand-text">واژگان انگلیسی</span>
+      </a>
+      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="باز کردن منو">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="ناوبری اصلی">
+        <a href="../index.html">خانه</a>
+        <a href="vocabulary.html" aria-current="page">واژگان</a>
+        <a href="flashcards.html">فلش‌کارت</a>
+        <a href="quiz.html">آزمون</a>
+        <a href="sentence-builder.html">جمله‌ساز</a>
+        <a href="challenges.html">چالش‌ها</a>
+        <a href="levels.html">سطح‌ها</a>
+        <a href="categories.html">موضوع‌ها</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="تغییر پوسته" title="تغییر پوسته"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container page-main">
+    <header class="page-head">
+      <span class="kicker">کاوش واژگان</span>
+      <h1>واژگان انگلیسی</h1>
+      <p class="lead">میان بیش از هزار واژه جست‌وجو کن؛ به فارسی یا انگلیسی. با سطح، موضوع و نقش دستوری فیلتر کن و برای دیدن معنی، مثال، مترادف و نکته‌های کاربردی روی هر واژه بزن.</p>
+    </header>
+
+    <section class="section" style="margin-top:26px" aria-label="جست‌وجو و فیلترها">
+      <div class="toolbar">
+        <div class="toolbar__row">
+          <div class="search-box">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <label class="visually-hidden" for="vocab-q">جست‌وجوی واژه</label>
+            <input class="input" id="vocab-q" type="search" placeholder="جست‌وجو به فارسی یا انگلیسی…" autocomplete="off" spellcheck="false" enterkeyhint="search">
+            <button type="button" class="search-box__clear" id="vocab-clear" aria-label="پاک کردن جست‌وجو" hidden>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg>
+            </button>
+          </div>
+          <div class="field">
+            <label for="vocab-category">موضوع</label>
+            <select class="select" id="vocab-category"></select>
+          </div>
+          <div class="field">
+            <label for="vocab-pos">نقش دستوری</label>
+            <select class="select" id="vocab-pos"></select>
+          </div>
+          <div class="field">
+            <label for="vocab-sort">ترتیب</label>
+            <select class="select" id="vocab-sort">
+              <option value="az">الفبایی A–Z</option>
+              <option value="za">الفبایی Z–A</option>
+              <option value="level">از ساده به پیشرفته</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="chip-row" id="vocab-level-chips" role="group" aria-label="سطح CEFR"></div>
+
+        <div class="toolbar__summary">
+          <span id="vocab-count" aria-live="polite">در حال بارگذاری…</span>
+          <button type="button" class="btn btn--ghost btn--sm" id="vocab-reset" hidden>پاک کردن فیلترها</button>
+        </div>
+      </div>
+
+      <div id="vocab-loading" class="results-grid" aria-hidden="true">
+        <div class="skeleton"></div>
+        <div class="skeleton"></div>
+        <div class="skeleton"></div>
+        <div class="skeleton"></div>
+        <div class="skeleton"></div>
+        <div class="skeleton"></div>
+      </div>
+      <div id="vocab-error"></div>
+      <div class="results-grid" id="vocab-grid" hidden></div>
+      <div id="vocab-empty" hidden></div>
+      <div class="load-more" id="vocab-more-wrap" hidden>
+        <button type="button" class="btn btn--soft" id="vocab-more"></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../index.html">
+            <span class="brand-mark" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </span>
+            <span class="brand-text">واژگان انگلیسی</span>
+          </a>
+          <p>یک ابزار ساده و سبک برای یادگیری واژگان انگلیسی، ساخته‌شده برای فارسی‌زبانان.</p>
+        </div>
+        <nav class="footer-links" aria-label="پیوندهای پانوشت">
+          <a href="vocabulary.html">واژگان</a>
+          <a href="flashcards.html">فلش‌کارت</a>
+          <a href="quiz.html">آزمون</a>
+          <a href="sentence-builder.html">جمله‌ساز</a>
+          <a href="challenges.html">چالش‌ها</a>
+          <a href="levels.html">سطح‌ها</a>
+          <a href="categories.html">موضوع‌ها</a>
+        </nav>
+      </div>
+      <p class="footer-note">همهٔ محتوای این سایت به صورت فایل‌های ایستا روی GitHub Pages میزبانی می‌شود. پیشرفت و نتایج تمرین‌ها فقط در حافظهٔ همین صفحه می‌ماند و با بستن یا تازه‌سازی صفحه پاک می‌شود. تلفظ صوتی در صورت پشتیبانی مرورگر در دسترس است.</p>
+    </div>
+  </footer>
+</body>
+</html>
